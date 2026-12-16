@@ -89,7 +89,7 @@ wall time. Keep that overhead small with dependency caching.
       matrix:
         shard: [1, 2, 3, 4]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # ... install ...
       - run: npx vitest run --shard=${{ matrix.shard }}/${{ strategy.job-total }}
 ```
