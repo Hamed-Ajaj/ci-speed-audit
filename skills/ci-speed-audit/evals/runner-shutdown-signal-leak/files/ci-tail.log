@@ -1,0 +1,5 @@
+2026-12-10T08:14:02.1Z  ✓ src/db/orders.test.ts (88 tests) 31211ms
+2026-12-10T08:14:40.5Z  ✓ src/db/stock.test.ts (64 tests) 22870ms
+2026-12-10T08:15:58.0Z  ✓ src/db/ledger.test.ts (140 tests) 51022ms
+2026-12-10T08:17:31.9Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+2026-12-10T08:17:32.0Z ##[error]The operation was canceled.

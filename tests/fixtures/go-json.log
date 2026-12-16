@@ -1,0 +1,2 @@
+{"Action":"pass","Package":"example.com/app/store","Test":"TestX","Elapsed":1.0}
+{"Action":"pass","Package":"example.com/app/store","Elapsed":3.5}

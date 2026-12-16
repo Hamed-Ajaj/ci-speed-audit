@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites><testsuite name="s">
+<testcase classname="com.app.OrderTest" name="a" time="1.5"/>
+<testcase classname="com.app.OrderTest" name="b" time="0.5"/>
+<testcase classname="spec.user" file="./spec/user_spec.rb" name="c" time="3"/>
+</testsuite></testsuites>

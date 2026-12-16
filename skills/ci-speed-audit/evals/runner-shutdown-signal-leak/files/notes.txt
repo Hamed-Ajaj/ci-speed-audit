@@ -1,0 +1,2 @@
+Runner: ubuntu-latest private repo (2 vCPU, 7 GB). Started failing last week, maybe 1 in 3 runs.
+Re-running usually passes. We already tried NODE_OPTIONS=--max-old-space-size=6144, no change.

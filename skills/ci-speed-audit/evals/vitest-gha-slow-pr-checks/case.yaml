@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: vitest-gha-slow-pr-checks
+expected_outcome: |
+  ci-audit.md gives a baseline (about 29 min PR runs, 2 vCPU runner) and shows unit tests (~1412s) dominate the critical path, with lint, tsc and build running serially in one job.
+  It ranks test files from the log and shows the src/db/*.test.ts files hold the large majority of test time.
+  It separates fixed per-file / per-test setup (freshDb boots a WASM Postgres and applies migrations per test) from test bodies, or says exactly how to measure that split, instead of assuming migrations are the cost.
+  It recommends running lint/tsc/build in parallel jobs and sharding tests, with a shard count backed by a simulation that accounts for per-job overhead, and does not recommend raising workers above 2.
+  It recommends verifying on CI over several runs.
+context:
+  scaffold_script: place-files.sh

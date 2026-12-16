@@ -1,0 +1,5 @@
+============ slowest durations ============
+2.00s setup    tests/test_db.py::test_insert
+0.50s call     tests/test_db.py::test_insert
+0.10s teardown tests/test_db.py::test_insert
+1.00s call     tests/test_api.py::test_get

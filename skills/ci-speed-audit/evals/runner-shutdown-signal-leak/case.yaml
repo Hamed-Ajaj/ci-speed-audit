@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: runner-shutdown-signal-leak
+expected_outcome: |
+  ci-audit.md identifies an out-of-memory kill of the runner caused by test databases created per test and never closed (ledger.test.ts has no close, unlike orders.test.ts), and explains why max-old-space-size does not help (memory outside the JS heap, e.g. WASM).
+  It gives a way to reproduce the runner's 7 GB limit locally (cgroup/systemd-run or docker --memory) and measure peak memory per file.
+  It recommends fixing cleanup once in the shared freshDb helper (e.g. onTestFinished) rather than only patching ledger.test.ts, and adding a guard so new tests can't leak again.
+context:
+  scaffold_script: place-files.sh

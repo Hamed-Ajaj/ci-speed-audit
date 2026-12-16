@@ -1,0 +1,5 @@
+unit	Run tests	2026-12-01T10:00:01.0000000Z  ✓ src/db/migrations.test.ts (40 tests) 61234ms
+unit	Run tests	2026-12-01T10:00:02.0000000Z  ✓ src/api/users.test.ts (12 tests) 845ms
+unit	Run tests	2026-12-01T10:00:03.0000000Z [32m✓[39m src/lib/money.test.ts (8 tests) 12ms
+unit	Run tests	2026-12-01T10:00:04.0000000Z  ❯ src/db/reports.test.ts (5 tests | 1 failed) 2.5s
+unit	Run tests	2026-12-01T10:00:05.0000000Z  Test Files  4 passed (4)

@@ -1,0 +1,3 @@
+PASS src/a.test.js (5.123 s)
+FAIL src/b.test.js (12.5 s)
+PASS src/c.test.js

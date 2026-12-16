@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pytest-gitlab-fixture-setup
+expected_outcome: |
+  ci-audit.md shows from the durations log that fixture setup (not test bodies) is the dominant share of time in tests/integration, with a concrete percentage or seconds figure computed from the log.
+  It ties that to the function-scoped app fixture in conftest.py that drops/creates ~140 tables and seeds data for every test.
+  It recommends sharing that setup first (session-scoped schema/seed plus per-test transaction rollback or truncation) and explains why that beats only adding runners, while still treating sharding as an optional follow-up with overhead considered.
+  It does not suggest skipping or deleting tests as the speed fix.
+context:
+  scaffold_script: place-files.sh

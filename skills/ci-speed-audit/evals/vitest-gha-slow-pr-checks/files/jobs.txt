@@ -1,0 +1,12 @@
+Run 4412 (pull_request), conclusion success, wall 29m 12s (from gh api .../jobs)
+build  28m 40s
+    Set up job              2s
+    Run actions/checkout     3s
+    Run actions/setup-node   9s
+    Run npm ci              74s
+    Run npm run lint        78s
+    Run unit tests        1412s
+    Run npx tsc --noEmit    96s
+    Run npm run build       86s
+Runner: ubuntu-latest, private repo. nproc printed 2.
+Last 10 PR runs (min): 27, 29, 31, 28, 30, 29, 26, 33, 29, 28
